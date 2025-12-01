@@ -17,7 +17,10 @@ public class devicecontroller {
         for (int i = 0; i < device.size(); i++) {
             operatingsystem d = device.get(i);
             System.out.println("booting"+ d.getName() + "" + d.getVersion()); 
-            
+            if (d instanceof linux) {
+                System.out.println(((linux)d).desktopEnvironmentName());
+            }
         }
     }
+    
 }
